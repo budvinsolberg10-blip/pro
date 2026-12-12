@@ -1,0 +1,131 @@
+
+body {
+    background: #0b0b14;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding-top: 65px;
+}
+
+.navbar {
+    background: #10101c;
+    border-bottom: 1px solid #28283c;
+}
+
+.brand-color {
+    color: #a855f7;
+}
+
+.btn-neon {
+    background: #9333ea;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-neon:hover {
+    background: #7e22ce;
+    color: white;
+}
+
+.bg-purple {
+    background: #9333ea;
+}
+
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(90deg, #0b0b14 15%, #0b0b14aa),
+        url("https://placehold.co/1600x700/21133d/ffffff?text=GAMING+ARENA")
+        center/cover;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+}
+
+.hero p {
+    color: #c2c2d0;
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin: 20px 0;
+}
+
+.search-box {
+    max-width: 280px;
+    background: #171727;
+    color: white;
+    border: 1px solid #393952;
+}
+
+.search-box:focus {
+    background: #171727;
+    color: white;
+    border-color: #a855f7;
+    box-shadow: none;
+}
+
+.category-btn {
+    color: white;
+    background: #19192a;
+    margin: 3px;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: #9333ea;
+    color: white;
+}
+
+.game-card {
+    background: #151522;
+    border: 1px solid #29293d;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.game-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 8px 25px #9333ea33;
+}
+
+.game-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.game-tag {
+    color: #c084fc;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.table {
+    border-color: #343449;
+}
+
+.game-modal {
+    background: #171727;
+    color: white;
+}
+
+footer {
+    background: #10101c;
+    color: #999;
+    border-top: 1px solid #28283c;
+}
+
+@media (max-width: 576px) {
+    .hero {
+        min-height: 400px;
+    }
+
+    .search-box {
+        max-width: 100%;
+        width: 100%;
+    }
+}
